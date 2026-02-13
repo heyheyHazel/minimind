@@ -1,0 +1,30 @@
+# 1. 忽略训练产物 (最重要的)
+checkpoints/
+out/
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# 2. 忽略数据集 (防止上传海量 JSON/CSV)
+dataset/*.jsonl
+dataset/*.json
+
+# 3. 忽略外部模型权重
+external_models/
+
+# 4. 忽略 Python 缓存与系统杂质
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+._____temp
+.lock
+
+# 5. 忽略日志与调试输出
+*.log
+wandb/
+debug/
+website/
+docs-minimind/
